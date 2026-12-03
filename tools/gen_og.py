@@ -26,6 +26,7 @@ FONT = os.path.join(ROOT, "assets", "fonts", "InterVariable.ttf")
 # JPEG, not PNG. The card is a photograph; the PNG of this exact image was
 # 632 KB, which is a slow, sometimes-skipped fetch for every unfurl.
 OUT = os.path.join(ROOT, "assets", "img", "og-v2.jpg")
+MARK = os.path.join(ROOT, "assets", "img", "mark-1024.png")
 
 W, H = 1200, 630
 INK = (243, 243, 245)
@@ -103,13 +104,12 @@ def main():
 
     d = ImageDraw.Draw(im)
 
-    # The three-disc mark, at the proportions the site's SVG uses.
-    cx, cy, rx, ry, gap = 96, 300, 38, 10, 23
-    for i, fill in enumerate(((138, 140, 148), (74, 74, 82), (243, 243, 245))):
-        y = cy + (i - 1) * gap
-        d.ellipse([cx - rx, y - ry, cx + rx, y + ry], fill=fill)
+    # The split-S mark, black and white (near-black tile, white S), pasted
+    # from the brand master the app icon is made from.
+    mk = Image.open(MARK).convert("RGBA").resize((76, 76), Image.LANCZOS)
+    im.paste(mk, (96 - 38, 300 - 38), mk)
 
-    d.text((150, 300), "Stack", font=load(FONT, 62, 620), fill=INK, anchor="lm")
+    d.text((152, 300), "Stack", font=load(FONT, 62, 620), fill=INK, anchor="lm")
     d.text((58, 404), TITLE, font=load(FONT, 54, 600), fill=INK, anchor="lt")
     d.text((58, 480), SUB, font=load(FONT, 25, 420), fill=MUT, anchor="lt")
 
