@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — Stack</title>
-  <meta name="description" content="Stack keeps your health data encrypted on your device. You sign in with just an email; cloud backup and feedback are opt-in. We never sell or harvest your data." />
+  <meta name="description" content="Your health data stays encrypted on your device. Sign in with just an email; backup and feedback are opt-in. We never sell or harvest your data." />
   <meta name="theme-color" content="#FBFBFA" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0B0B0F" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://trackyourstack.app/privacy.html" />
   <meta property="og:title" content="Privacy Policy — Stack" />
-  <meta property="og:description" content="Stack keeps your health data encrypted on your device. You sign in with just an email; cloud backup and feedback are opt-in. We never sell or harvest your data." />
+  <meta property="og:description" content="Your health data stays encrypted on your device. Sign in with just an email; backup and feedback are opt-in. We never sell or harvest your data." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://trackyourstack.app/privacy.html" />
   <meta property="og:image" content="https://trackyourstack.app/assets/img/og.png" />
@@ -20,6 +20,7 @@
   <link rel="preload" href="assets/fonts/inter-subset.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/mono.css?v=4" />
   <script>(function(){try{var t=localStorage.getItem("stack-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stack","item":"https://trackyourstack.app/"},{"@type":"ListItem","position":2,"name":"Privacy","item":"https://trackyourstack.app/privacy.html"}]}</script>
 </head>
 <body>
   <header class="nav scrolled" id="nav">
@@ -37,135 +38,152 @@
     <article class="legal">
       <a href="index.html" class="back-link">← Back to Stack</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: September 4, 2026</p>
+      <p class="updated">Last updated: December 2, 2026</p>
 
-      <p>Stack (the “App”, “we”, “us”, “our”) is operated by <strong>Cedar Hills Studio LLC</strong>.
+      <p>Stack (the “App”) and the website trackyourstack.app are run by <strong>Cedar Hills Studio LLC</strong> (“we”, “us”, “our”).
+        This policy explains what the App and the website do with your information.
         Questions: <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a>.</p>
 
       <div class="short">
         <strong>The short version</strong>
         <ul>
-          <li>Your <strong>health data lives on your device</strong>, in an <strong>encrypted</strong> database — and stays there unless you turn on Cloud backup.</li>
-          <li>A <strong>Stack account is optional</strong> — everything on your device works without one; choose “Continue without an account”. If you do create one, you sign in with your <strong>email</strong> using a one-time code — no password — and the account holds <strong>only your email</strong>, never what you take (Section 3b).</li>
-          <li>We <strong>never sell, rent, share, or harvest your data</strong> — not your medications, not your results, nothing. That is the promise.</li>
-          <li>Beyond an account email, if you choose to create an account, features that send data off your device are <strong>opt-in</strong>: <strong>Cloud backup</strong> (an encrypted copy for recovery), <strong>Juno</strong> (the assistant sends text — your question, the text your phone read off any label photo you attach, and text you dictate or scan while adding a compound; never the photo itself), <strong>product-update emails</strong>, and <strong>sending feedback</strong>. Details in Sections 3b and 5.</li>
-          <li><strong>Purchases go through the App Store or Google Play</strong>, and may also be offered through checkout on our website processed by <strong>Stripe</strong>. Either way, the store or Stripe is the merchant of record and handles your payment details; we receive only your resulting subscription status, never card numbers (Section 8).</li>
-          <li>We show <strong>no ads</strong> and use <strong>no advertising identifiers or cross-app tracking</strong>. We do use <strong>anonymous, aggregate analytics and crash reporting</strong> to improve the App; these never include your health data (Section 3a).</li>
-          <li>The account only knows your email. Your <strong>health data stays on your device</strong> unless you turn on Cloud backup, or type it into Juno yourself.</li>
-          <li>Label scanning runs <strong>on your device</strong>; the App does not upload your photos.</li>
+          <li>What you log (what you take, doses, schedules, lab results, weight, notes) is stored <strong>on your phone</strong>, in an encrypted database. We do not have a copy.</li>
+          <li>An account is <strong>optional</strong>. If you make one, you sign in with your email and a 6-digit code. There is no password.</li>
+          <li>Some information does leave your phone. <a href="#what-leaves">Section 3</a> lists every case: anonymous usage counts and crash reports (always on), your subscription status (if you start a trial or subscribe), your email (if you make an account), text you choose to have read while you <strong>build your stack</strong> (only after you allow it), voice dictation (handled by your phone’s own speech service), and feedback you send.</li>
+          <li>After setup, Juno’s chat is answered by code on your phone. What you type to Juno there is not sent anywhere.</li>
+          <li>We do <strong>not sell</strong> your information. The App has no ads. We do not use advertising IDs or track you across other apps.</li>
+          <li>You can delete everything on your phone, and your account, from inside the App (<a href="#deleting">Section 9</a>).</li>
+          <li>Stack is for adults <strong>18 and older</strong>.</li>
         </ul>
       </div>
 
-      <h2>1. Scope</h2>
-      <p>This policy covers the Stack mobile application and the Stack website account and web checkout at trackyourstack.app. It does not cover any third-party service you choose to send your data to (for example, a cloud drive where you save a backup).</p>
-
-      <h2>2. What the App stores on your device</h2>
-      <p>Everything you enter is stored <strong>locally on your device</strong>, including:</p>
+      <h2>1. What stays on your phone</h2>
+      <p>Everything you enter is stored only on your device. That includes:</p>
       <ul>
-        <li>Compounds/medications, doses, units, titration ladders, schedules, and reminders;</li>
-        <li>Injection sites and rotation history;</li>
-        <li>Vial/supply amounts and projections;</li>
-        <li>Bloodwork/lab results, weight entries, side effects, and notes;</li>
-        <li>Adherence history, streaks, titles/milestones, and app settings.</li>
+        <li>what you take, doses, units, schedules and reminders;</li>
+        <li>injection sites and supplies;</li>
+        <li>lab results, blood pressure, weight, side effects and notes;</li>
+        <li>streaks, milestones and settings, and a first name if you give one;</li>
+        <li>a photo you choose as a card background, and a sound you choose for reminders.</li>
       </ul>
-      <p>This is held in an <strong>encrypted on-device database</strong> (SQLCipher). The encryption key is stored in your device’s secure storage (Android Keystore / iOS Keychain). <strong>We do not have a copy and cannot access it.</strong></p>
-
-      <h2>3. What we never collect, sell, or share</h2>
-      <p>Whatever you do in the App, we never collect, receive, store, sell, rent, or share:</p>
+      <p>This is held in an <strong>encrypted database</strong> (SQLCipher). The key is kept in your phone’s secure storage. We cannot read it.</p>
+      <p>Some reading happens on your phone and nowhere else:</p>
       <ul>
-        <li>Your name, real-world identity, location, contacts, or advertising identifiers;</li>
-        <li>Your <strong>health or medication data</strong> — what you take, your doses, your lab results, your weight — in a form tied to you (unless you turn on Cloud backup, Section 3b);</li>
-        <li>Anything used to track you across other apps or services.</li>
-      </ul>
-      <p><strong>We never sell, rent, trade, or harvest any of your information, full stop</strong> — including anything you send us through the optional features in Sections 3b and 5. We use your data only to run the feature you asked for (reach you about Stack, restore your backup, answer your feedback). By default the App does not transmit your personal or health data anywhere; the only thing that leaves automatically is the anonymous analytics and crash reports described next. The optional features that <em>can</em> send data off your device — email, cloud backup, and feedback — are covered in Sections 3b and 5, and each is off until you turn it on.</p>
-
-      <h2>3a. Anonymous analytics and crash reports</h2>
-      <p>To see which features are used and to fix bugs, the App uses two privacy-preserving tools. <strong>Neither ever receives your health, medication, dose, weight, or personal data, and neither can tie anything back to you.</strong></p>
-      <ul>
-        <li><strong>Aptabase</strong> (anonymous usage analytics): records anonymous, aggregate events — for example, that a screen was opened or a dose was logged — with <strong>no user identifier</strong> and <strong>no personal content</strong>. We only ever see counts, in aggregate.</li>
-        <li><strong>Sentry</strong> (crash reporting): if the App crashes, it sends an anonymous crash report with the technical error and your device model, OS, and app version. It is configured to <strong>never</strong> send your IP address, identity, or any of your data.</li>
-      </ul>
-      <p>There are <strong>no advertising identifiers</strong> and <strong>no cross-app tracking</strong>. Think of these as a usage counter and a smoke detector — never a window into your stack.</p>
-
-      <h2>3b. Your account, and optional features that send data off your device</h2>
-      <p><strong>Your account (optional).</strong> You can use Stack without an account — choose “Continue without an account” and everything on your phone works. If you do create one, you use your <strong>email</strong> and authenticate with a one-time link or code — no password. We store that email and use <strong>Supabase</strong> (Section 8) to send the code and keep you signed in across your devices and the web. The account holds <strong>only your email</strong>. Your health data stays encrypted on your device unless you turn on <strong>Cloud backup</strong> (described below), which stores an encrypted copy — and its decryption key — under that account so we can restore it for you.</p>
-      <p>Everything below is <strong>opt-in</strong>. Each one is off until you turn it on, and none is required to use the App. When they do send data, it goes to <strong>Supabase</strong>, the backend hosting provider we use (see Section 8). We use it only for the feature you enabled, and we never sell or share it.</p>
-      <ul>
-        <li><strong>Email (product updates):</strong> if you choose to join our updates list, we store the <strong>email address you enter</strong>, along with an anonymous install identifier, the source of the sign-up, and your app/OS version, so we can email you about Stack and avoid duplicate sign-ups. You can leave the list at any time using the unsubscribe link in any email or by contacting us. We do not use your email for anything but Stack, and we never sell it.</li>
-        <li><strong>Cloud backup (optional recovery):</strong> if you turn on Cloud backup, we store your <strong>email</strong> (used to sign you in with a one-time code) and an <strong>encrypted copy of your Stack data</strong> on our backend so you can restore everything on a new phone. Your data is encrypted on your device before it is uploaded. <strong>Important, in plain terms:</strong> so that we can restore your data even if you lose your phone and every password, the App also stores the decryption key alongside the backup. This means <strong>Cloud backup is a convenience feature, not a zero-knowledge one</strong> — while we never look at, sell, or share your data, the encrypted copy on our backend is technically accessible to us, unlike the copy on your device. This is a deliberate trade-off for painless recovery. If you want your health data to stay only on your device, simply leave Cloud backup off (it is off by default). You can turn it off and request deletion of your cloud copy at any time (Section 10).</li>
-        <li><strong>Anonymous install identifier:</strong> each install of the App generates a <strong>random identifier</strong> that is not your name and does not identify you in the real world. It is used to de-duplicate sign-ups and, if you enable an optional feature above, to link that install's records. It only becomes associated with your email if you choose to give us one.</li>
-        <li><strong>Juno (the in-app assistant):</strong> when you ask Juno a question, <strong>text</strong> is sent to our processing endpoint on Cloudflare, which forwards it to <strong>OpenRouter</strong> (an AI model provider) to generate a reply. That text is: your typed message; the recent messages in the same conversation, so Juno can follow it; the text your phone read off a label photo you attach, if you attach one; and the text you type, dictate or scan when adding a compound, in the case where the App cannot make sense of it on its own. <strong>The photo itself is never sent</strong> — your phone reads it and only the reading leaves. It is all sent <strong>without your account, email, or any app identifier</strong>; like any internet request it necessarily carries your IP address to the services that process it, but we attach nothing that identifies you, and we do not store your conversations on our backend. One exception you control: if you tap <strong>“Report this reply”</strong>, that reply’s text (and your note, if you add one) is sent to us as feedback so we can fix it. Please don’t include anything you’d rather not send off your device. Juno is optional — the rest of the App works without it.</li>
-        <li><strong>Voice dictation:</strong> if you use the microphone to dictate to Juno or to speak your protocol during setup, the audio is transcribed by <strong>your operating system’s speech-recognition service</strong> (Apple or Google), which may process it on their servers. Only the resulting text is used, and we never receive or store your recordings.</li>
-        <li><strong>Feedback:</strong> if you send feedback from within the App (including “Report this reply” in Juno), we receive your <strong>message</strong> and basic technical context (app version, device/OS) so we can act on it. Please don't include health details you'd rather keep private in a feedback message.</li>
+        <li><strong>Scan a label</strong> and <strong>import a lab report</strong> (a photo or a PDF) read the text with Google ML Kit’s on-device text recognition. The image is not uploaded and is not kept after it is read.</li>
+        <li>The <strong>doctor report</strong> (a PDF) and the <strong>share card</strong> (an image) are made on your phone. They leave it only if you share or save them.</li>
+        <li><strong>Reminders</strong> are local notifications set on your phone, including the reminder two days before a free trial ends. They do not go through any server.</li>
       </ul>
 
-      <h2>4. Camera and photos (label scanning)</h2>
-      <p>The “Scan a label” feature uses your camera, or a photo you choose, and reads the text <strong>entirely on your device</strong> using Google’s ML Kit on-device text recognition. The image is processed locally to pre-fill fields. <strong>The App does not upload your photos</strong>, and it does not save the image after reading it.</p>
-
-      <h2>5. Backups and sharing — you’re in control</h2>
+      <h2>2. What we never do</h2>
       <ul>
-        <li><strong>Local backup file:</strong> You can create an <strong>encrypted backup file</strong> protected by a password you choose. The App writes the file and hands it to your device’s share sheet so <strong>you</strong> can save it wherever you like. Once you send it somewhere, that destination’s own terms apply. We never receive this file, and <strong>we cannot recover its password</strong> — keep it safe.</li>
-        <li><strong>Cloud backup (optional):</strong> If you turn it on, an encrypted copy of your data is stored on our backend so you can recover it on a new phone with an emailed code. See Section 3b for exactly what is stored and the convenience-vs-zero-knowledge trade-off. It is off by default. You can turn it off at any time, and the cloud copy is removed when you delete your account in the App — or ask us and we will delete just the backup (Section 10).</li>
-        <li><strong>Stack sharing:</strong> Stack-share codes/QR are encrypted and shared <strong>directly by you</strong> with whoever you choose. These do not pass through our backend.</li>
-        <li><strong>Doctor report:</strong> the report PDF is generated <strong>entirely on your device</strong> from your local data, and leaves it only when <strong>you</strong> print it or share it through your device’s share sheet. We never receive it.</li>
+        <li>We do not sell your personal information or your health information.</li>
+        <li>We do not use your information for advertising. The App contains no ads and no advertising SDKs.</li>
+        <li>We do not use advertising IDs, and we do not track you across other companies’ apps or websites.</li>
+        <li>We do not put what you log into usage counts or crash reports.</li>
+        <li>We do not use your information to train our own AI models. (What model providers do is covered in Section 3.5.)</li>
       </ul>
 
-      <h2>6. Notifications</h2>
-      <p>Dose reminders are <strong>local notifications</strong> generated and shown on your device. They are not sent through any server.</p>
-
-      <h2>7. Permissions the App may request, and why</h2>
+      <h2 id="what-leaves">3. What leaves your phone, and why</h2>
+      <p><strong>3.1 Anonymous usage counts (Aptabase). Always on.</strong> The App sends short events such as “app opened”, “a dose was logged” or “the paywall was shown”, sometimes with a simple label (for example which plan was bought, or whether something came from the built-in library). It never sends names, doses, notes or anything you typed. Each event carries the app version, operating system version and language. There is no user ID and no advertising ID. The request reaches Aptabase from your network address, like any internet request; the App does not add it to the event. We use these counts to see which features are used.</p>
+      <p><strong>3.2 Crash reports (Sentry). Always on.</strong> If the App hits an error, it sends a technical report: the error, where in the code it happened, your device model, operating system version and app version. The App is set up to leave out your identity, your IP address and request details from the report, and the report is not designed to include anything you logged. The connection itself comes from your network address; whether Sentry keeps that address is a Sentry setting. We use crash reports to fix bugs.</p>
+      <p><strong>3.3 Your subscription (Google Play or the App Store, and RevenueCat).</strong> If you start a trial or subscribe, your app store takes the payment. We never see your card details. <strong>RevenueCat</strong> keeps your subscription status for us so it can be restored on a new phone. RevenueCat receives: a random customer ID (or your account ID if you are signed in), the plan you bought and its price, the store’s purchase record, and a creator code if you enter one. If you are signed in, the App also gives RevenueCat your <strong>account email</strong> and the <strong>first word of the name</strong> you gave in setup. We never send RevenueCat anything about what you take. We do not send trial or renewal emails today. If we start, we will use that email and first name only for messages about your account and subscription, and we will update this policy first.</p>
+      <p><strong>3.4 Your account (optional, Supabase).</strong> You can use the App without an account by choosing “Continue without an account”. If you make one, our backend provider <strong>Supabase</strong> stores your email address and an account ID. It also keeps standard sign-in records, such as sign-in times and the network address used, for security. Your 6-digit code is emailed through our email provider, <strong>Resend</strong>. Your account does not hold your log.</p>
+      <p><strong>3.5 Building your stack with Juno (the App asks first).</strong> When you set up your stack, or use “Add your whole stack”, your phone first tries to read what you typed, said or scanned by itself. If it cannot, and only after you allow it in a one-time prompt, the App sends <strong>that text</strong> to be read by an AI language model:</p>
       <ul>
-        <li><strong>Notifications / exact alarms</strong> — to deliver your dose reminders on time.</li>
-        <li><strong>Camera</strong> — only when you use “Scan a label.”</li>
-        <li><strong>Photos / media</strong> — only when you pick a label image or save/share a backup file.</li>
-        <li><strong>Microphone</strong> — only when you use voice capture to dictate a log entry. The audio is transcribed by <strong>your operating system’s speech recognition service</strong> (Apple or Google), which may process it on their servers; it is used only to produce the text and we never store your recordings.</li>
-        <li><strong>Health Connect (Android) / Apple Health (iOS)</strong> — only if you turn on <strong>Connected apps</strong> in Settings, to read your <strong>weight, steps, sleep, and resting heart rate</strong> so they can show up next to what you log. This is <strong>read-only</strong> — the App never writes to Health Connect or Apple Health — and everything it reads stays on your device: weight joins your existing Weight log like a manual entry, and steps/sleep/heart rate are shown live and never stored. None of it is sent to us or to anyone else.</li>
-        <li><strong>Biometric / device credential</strong> — only if you enable the optional app lock; this is handled by your operating system and we never receive your biometrics.</li>
+        <li>It goes through our server on <strong>Cloudflare</strong> to <strong>OpenRouter</strong> (an AI model router), and on to the company hosting the model. Today that is NVIDIA’s model served through OpenRouter, with <strong>DeepInfra</strong> as a backup host.</li>
+        <li>The text is what you typed or dictated, or the text your phone read off a label photo. <strong>The photo itself is never sent.</strong> The text can include medicine names, doses and conditions you mention.</li>
+        <li>No account, email or device ID is attached. Our server uses your network address only to limit how many requests one connection can make; we do not store it.</li>
+        <li>We do not keep the text. OpenRouter and the model hosts may keep logs under their own policies, and some free model endpoints may use requests to improve their models. We cannot control that, so leave out anything you would rather not send.</li>
+        <li>You can turn this off at any time in <strong>Settings → Help &amp; about → Juno permission</strong>. Adding things by hand always works.</li>
       </ul>
-      <p>You can grant or revoke these in your device settings; some features won’t work without them.</p>
+      <p><strong>3.6 Voice dictation.</strong> If you tap the microphone, your phone’s own speech recognition service (Google or Apple) turns your speech into text. It may process the audio on its servers under its own policy. The App uses only the text. We never receive or keep the recording.</p>
+      <p><strong>3.7 Feedback and “Report this reply”.</strong> If you send feedback, or report something Juno said, we receive your message, the type of feedback, the app version, operating system version and device model, and your email only if you choose to add it. It is stored with Supabase. Please leave out health details you would rather keep private.</p>
+      <p><strong>3.8 Email updates (optional).</strong> If you join the updates list in the App, we store the email address you enter, where in the App you signed up, and your app and operating system version, with Supabase. We use it only to email you about Stack.</p>
+      <p><strong>3.9 Backup files you make.</strong> <strong>Settings → Data &amp; backup → Backup &amp; restore</strong> writes a file with your whole log and hands it to your phone’s share sheet, so you can save it where you like. If you set a password, the file is encrypted with it, and we cannot recover that password. <strong>If you leave the password blank, the file is not encrypted</strong>, and anyone who gets the file can read it. We never receive backup files. Where you save one, that service’s terms apply.</p>
+      <p><strong>3.10 Cloud backup.</strong> Not offered in this version of the App. If you used it in an earlier test version, deleting your account removes a copy stored under the same email (<a href="#deleting">Section 9</a>), or email us to delete it.</p>
+      <p id="email-list"><strong>3.11 The website.</strong> trackyourstack.app uses no analytics and no advertising cookies. It remembers your light or dark choice in your browser. If you sign in on the website’s account page, Supabase emails you a one-time sign-in link and your browser keeps your session until you sign out. If the website offers an email sign-up form, you are added only after you click a confirmation link; we store the address, which form you used and when you agreed, using Cloudflare and Resend; and every email has an unsubscribe link. Our hosting provider may keep standard server logs.</p>
 
-      <h2>8. Third-party components</h2>
+      <h2>4. Who receives information (service providers)</h2>
+      <p>Each provider gets only what it needs for its job, as described in Section 3:</p>
       <ul>
-        <li><strong>Google ML Kit (on-device text recognition)</strong> — runs locally for label scanning; the App does not send your images to Google.</li>
-        <li><strong>Aptabase</strong> (anonymous usage analytics) and <strong>Sentry</strong> (crash reporting) — see Section 3a; neither receives your health or personal data.</li>
-        <li><strong>Supabase</strong> (backend hosting + account authentication) — stores your account email and sends your sign-in code, and stores the data from the opt-in features in Section 3b (your email, your encrypted Cloud backup, and feedback you send). Governed by Supabase's own security and privacy terms.</li>
-        <li><strong>RevenueCat</strong> (subscription status, so a purchase restores on a new device) and <strong>Stripe</strong> (payment processing, if we offer checkout on our website) — used only if you subscribe. Payment itself is handled by the <strong>App Store, Google Play, or Stripe</strong>, never by us. <strong>We never see or store full card numbers.</strong> Each is governed by its own privacy terms.</li>
-        <li><strong>Cloudflare</strong> (request forwarding) and <strong>OpenRouter</strong> (AI model provider) — used only for Juno; they receive the text you type into Juno, with no account or identifier attached. Each is governed by its own privacy terms.</li>
-        <li><strong>Your operating system, and any app you choose</strong> to receive a shared backup or stack code.</li>
+        <li><strong>Aptabase</strong> (usage counts) and <strong>Sentry</strong> (crash reports).</li>
+        <li><strong>Google Play</strong> or the <strong>App Store</strong> (payments) and <strong>RevenueCat</strong> (subscription status).</li>
+        <li><strong>Supabase</strong> (account, feedback and email-updates storage) and <strong>Resend</strong> (sign-in and account emails).</li>
+        <li><strong>Cloudflare</strong> (our server for Juno and the website), <strong>OpenRouter</strong>, and the model host behind it (NVIDIA, or DeepInfra), only for building your stack after you allow it.</li>
+        <li><strong>Google ML Kit</strong> runs on your phone and receives nothing from us. Your phone’s speech service handles dictation.</li>
       </ul>
-      <p>We integrate <strong>no advertising and no cross-app tracking SDKs</strong>. Beyond the anonymous analytics and crash reporting in Section 3a, the account and optional features in Section 3b, and the messages you choose to send to Juno, the App does not transmit your data.</p>
+      <p>Apart from the model providers’ own practices described in Section 3.5, these providers handle the information to provide their service to us, under their own terms and privacy policies, and not to advertise to you. We may also share information if the law requires it, to protect someone’s safety, or as part of a sale or merger of our business, in which case this policy keeps applying to it.</p>
 
-      <h2>9. How your data is protected</h2>
+      <h2>5. Permissions the App asks for</h2>
       <ul>
-        <li>On-device database <strong>encryption</strong> (SQLCipher); key stored in your OS secure storage;</li>
-        <li>Optional <strong>biometric/PIN lock</strong> to open the App;</li>
-        <li>Backup files are <strong>encrypted with your password</strong> before they leave the App.</li>
+        <li><strong>Notifications and exact alarms</strong>: to show your reminders on time.</li>
+        <li><strong>Camera</strong>: only when you scan a label or a lab report.</li>
+        <li><strong>Photos and files</strong>: only when you pick a label or lab report image, a PDF, a backup file, a card background or a reminder sound, or save a backup or a share card.</li>
+        <li><strong>Microphone and speech recognition</strong>: only when you dictate.</li>
+        <li><strong>Face ID, fingerprint or device passcode</strong>: only if you turn on the optional app lock. Your phone checks it; we never receive it.</li>
       </ul>
-      <p>No system is perfectly secure; you are responsible for securing your device and your backups.</p>
+      <p>The App does not ask for your location or contacts, and this version does not connect to Health Connect or Apple Health. You can change permissions in your phone’s settings at any time.</p>
 
-      <h2>10. Keeping and deleting your data</h2>
-      <p>Your on-device data is <strong>yours to control.</strong> You can:</p>
+      <h2>6. How long we keep information</h2>
       <ul>
-        <li>Delete individual entries in the App;</li>
-        <li>Use <strong>Settings → wipe all data</strong> to erase everything on the device (irreversible);</li>
-        <li>Uninstall the App to remove its data from your device.</li>
+        <li><strong>On your phone:</strong> until you delete it or uninstall the App.</li>
+        <li><strong>Account (email, account ID, sign-in records):</strong> until you delete your account.</li>
+        <li><strong>Email updates sign-up:</strong> until you delete your account or ask us to remove it.</li>
+        <li><strong>Feedback:</strong> up to 2 years, then deleted. Sooner if you ask, or when you delete your account (for feedback sent with that account’s email).</li>
+        <li><strong>Text sent while building your stack:</strong> not kept by us. Our server holds it only while it is being read. Model providers: see Section 3.5.</li>
+        <li><strong>Crash reports:</strong> deleted by Sentry at the end of its retention period, 90 days or less.</li>
+        <li><strong>Usage counts:</strong> kept as anonymous totals that cannot be linked to you.</li>
+        <li><strong>Subscription records:</strong> kept by your app store and RevenueCat for as long as needed to run your subscription and meet tax and accounting rules, under their policies.</li>
+        <li><strong>Requests you email us:</strong> completed within 30 days. Copies in our providers’ routine system backups may remain for up to 30 more days before they are overwritten.</li>
       </ul>
-      <p>For data on our backend: you can <strong>delete your account directly in the App</strong> (Account → Delete account), which removes your account, its email, and any Cloud backup stored under it from our backend; you can also <strong>leave the updates list</strong> via any email’s unsubscribe link (unsubscribing stops the emails; to have the stored sign-up record itself deleted, contact us), or contact <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a> and we will delete what you ask us to. If you never used those features, we hold nothing to delete.</p>
 
-      <h2>11. Children</h2>
-      <p>Stack is intended for <strong>adults (18+)</strong> and is not directed to children. We do not knowingly collect personal data from anyone under 18. If you are under 18, do not use the App. If you believe a child has provided us an email or other data through an opt-in feature, contact us and we will delete it.</p>
+      <h2>7. Your choices, and taking back permission</h2>
+      <ul>
+        <li>Turn reading by Juno on or off: <strong>Settings → Help &amp; about → Juno permission</strong>.</li>
+        <li>Turn off notifications, camera, microphone or photo access in your phone’s settings.</li>
+        <li>Leave the email list with the unsubscribe link in any email, or ask us.</li>
+        <li>Delete your account, or everything on your phone (<a href="#deleting">Section 9</a>).</li>
+        <li>Uninstall the App.</li>
+      </ul>
 
-      <h2>12. Your privacy rights (GDPR / UK GDPR / CCPA-CPRA and similar)</h2>
-      <p>Because your personal and health data stays on your device by default, you can exercise rights such as access, correction, deletion, and portability <strong>directly in the App</strong> (view, edit, export via backup, or wipe). For any data you sent us through an opt-in feature (Section 3b) — your email or a Cloud backup — you can access, correct, or delete it by contacting us at the email above. We do not “sell” or “share” personal information as those terms are defined under U.S. state laws. Questions about your rights: contact us at the email above.</p>
+      <h2>8. Security</h2>
+      <p>Your log is encrypted on your phone, and you can add an app lock. Information sent to our providers travels over encrypted connections (HTTPS), and our backend tables only let each person reach their own records. No system is perfectly secure. You are responsible for your phone, your email account, and any backup files you save. If a breach affects your information, we will notify you and the authorities as the law requires, including under the FTC Health Breach Notification Rule where it applies.</p>
 
-      <h2>13. International users</h2>
-      <p>The App runs locally on your device wherever you are. If you use an opt-in feature in Section 3b, the data for that feature is stored on our backend provider's servers, which may be located in the United States; by using those features you consent to that processing. Everything else stays on your device.</p>
+      <h2 id="deleting">9. Deleting your information</h2>
+      <ul>
+        <li><strong>Everything on your phone:</strong> <strong>Settings → Data &amp; backup → Delete everything</strong>, then type DELETE. This cannot be undone. Uninstalling the App also removes it.</li>
+        <li><strong>Your account:</strong> <strong>Settings → Data &amp; backup → Account → Delete account</strong>, then type DELETE. This deletes your account, its email and sign-in records, any email-updates sign-up and any feedback sent with that email, and any cloud backup from an earlier version stored under the same email. It also erases the log on that phone.</li>
+        <li><strong>By email:</strong> write to <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a> from the address on your account and ask us to delete it. You do not need the App installed or a subscription. We will confirm and finish within 30 days.</li>
+        <li>Deleting your account <strong>does not cancel a subscription</strong>. Cancel it in your app store first.</li>
+        <li>We cannot delete purchase records held by your app store. We can ask RevenueCat to delete the customer record it keeps for us; email us. Usage counts and crash reports carry no identity, so they cannot be found or tied to you.</li>
+      </ul>
+      <p>The full steps are on the <a href="data-deletion.html">data deletion page</a>.</p>
+
+      <h2>10. Children</h2>
+      <p>Stack is for adults <strong>18 and older</strong>. It is not directed to children, and we do not knowingly collect information from anyone under 18. If you believe a child has given us information, email us and we will delete it.</p>
+
+      <h2>11. Your privacy rights in the United States</h2>
+      <p>Depending on where you live, you may have the right to know what we hold about you, to get a copy, to correct it, to delete it, and to appeal if we turn down a request. Most of your information is on your phone, where you can view, export (Backup &amp; restore) and delete it yourself. For information we hold (Section 3), email <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a>. We will check the request against the email on file, answer within 45 days, and not treat you differently for asking. You can use an authorized agent. If we refuse a request, reply with “Appeal” and we will review it and answer within 45 days. We do not sell personal information, we do not “share” it for cross-context behavioral advertising, and we use sensitive information only to provide the features you ask for.</p>
+
+      <h2 id="consumer-health-data">12. Consumer health data (Washington, Nevada, Connecticut and similar laws)</h2>
+      <p>This section is our consumer health data privacy policy.</p>
+      <ul>
+        <li><strong>What we collect:</strong> text you allow us to send while building your stack, which may name medicines, doses, conditions or lab values (Section 3.5); health details you choose to write in feedback (Section 3.7); and your account email and subscription status, to the extent they show that you use a health-tracking app (Sections 3.3 and 3.4). Everything else you log stays on your phone and we do not collect it.</li>
+        <li><strong>Why:</strong> to read your setup text so the App can fill in your stack, to answer your feedback, and to run your account and subscription.</li>
+        <li><strong>Where it comes from:</strong> from you, through the App.</li>
+        <li><strong>Who receives it:</strong> only the service providers that process it for us: Cloudflare, OpenRouter and the model host (NVIDIA or DeepInfra) for setup text; Supabase for feedback and accounts; RevenueCat and your app store for subscriptions; Resend for account emails. We have no affiliates that receive it.</li>
+        <li><strong>We do not sell consumer health data</strong>, and we do not use it for advertising.</li>
+        <li><strong>Your rights:</strong> to confirm whether we hold your consumer health data, to see it, to have it deleted, and to withdraw consent (Section 7). Email <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a>. We answer within 45 days. If we refuse, reply with “Appeal” and we will answer within 45 days.</li>
+      </ul>
+
+      <h2>13. If you live outside the United States</h2>
+      <p>We are based in the United States, and our providers may process information in the United States and other countries. Where the GDPR or UK GDPR applies, Cedar Hills Studio LLC is the controller. We rely on your <strong>consent</strong> for setup text sent to the model providers (which can be health data) and for email updates; on <strong>our contract with you</strong> to run your account and subscription; and on our <strong>legitimate interest</strong> in keeping the App working (crash reports and usage counts). You have the rights to access, correct, delete, restrict, object, port your data, and withdraw consent at any time, and you can complain to your local data protection authority. To use any of these rights, email hello@trackyourstack.app.</p>
 
       <h2>14. Changes to this policy</h2>
-      <p>We may update this policy as the App changes. When we add or change an optional feature that sends data off your device, we describe it here and update the app stores’ data-safety information <strong>before</strong> that release. Material changes are reflected by the “Last updated” date.</p>
+      <p>When the App or website changes how it handles information, we update this policy and its date before the change ships. If a change means information leaves your phone in a new way, the App will ask you first.</p>
 
       <h2>15. Contact</h2>
-      <p><strong>Stack</strong> — <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></p>
+      <p><strong>Cedar Hills Studio LLC</strong> — <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></p>
 
       <a href="index.html" class="back-link">← Back to Stack</a>
     </article>
@@ -174,7 +192,7 @@
   <footer class="footer">
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> Cedar Hills Studio LLC — the operator of Stack.</span>
-      <span><a href="terms.html">Terms</a> · <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></span>
+      <span><a href="tools/">Tools</a> · <a href="templates/">Templates</a> · <a href="guides/">Guides</a> · <a href="terms.html">Terms</a> · <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></span>
     </div>
     <div class="disclaimer-band">Stack is a personal tracking tool, not medical advice. Talk to your doctor or pharmacist about your treatment.</div>
   </footer>
