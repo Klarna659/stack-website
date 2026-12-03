@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Your account — sign in | Stack</title>
-<meta name="description" content="Sign in to your Stack account to see your subscription status across the app and web." />
+<meta name="description" content="Sign in to your Stack account on the web. Your subscription is bought and managed in the app." />
 <meta name="robots" content="noindex" />
 <meta name="theme-color" content="#FBFBFA" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#0B0B0F" media="(prefers-color-scheme: dark)" />
@@ -49,7 +49,7 @@
       <div id="acct-signedout" hidden>
         <h1 style="font-size:clamp(30px,5vw,44px);margin:12px 0 14px">Sign in</h1>
         <p class="lead" style="font-size:17px;margin-bottom:26px">One account for the web and the app.
-        Sign in with the same email you use in the app to see your subscription status here too.</p>
+        Sign in with the same email you use in the app.</p>
         <form class="panel" id="acct-form" novalidate>
           <div class="field">
             <label for="acct-email-input">Email</label>
@@ -68,19 +68,20 @@
         <div class="panel" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
           <div>
             <div class="eyebrow" style="margin-bottom:6px">Membership</div>
-            <span class="tier-badge" id="acct-tier">Not subscribed</span>
+            <span class="tier-badge" id="acct-tier">Shown in the app</span>
           </div>
           <a class="btn btn-primary" href="../pricing/" id="acct-plus-hint">See pricing</a>
         </div>
         <div class="panel" style="margin-top:14px">
           <h3 style="font-size:16px;margin-bottom:6px">Using the app?</h3>
           <p class="muted" style="font-size:14px;margin:0;line-height:1.6">Open Stack on your phone and sign in with
-          <strong style="color:var(--ink)">this same email</strong> to see the same subscription status there.
-          Nothing to restore, nothing to re-enter. Subscriptions are bought in the app, through Google Play.</p>
+          <strong style="color:var(--ink)">this same email</strong> to keep your subscription with you on a new phone.
+          Subscriptions are bought and managed in the app, through the App Store or Google Play, and the app is where your
+          plan is shown (Settings → Subscription). This page cannot show it yet.</p>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:14px;flex-wrap:wrap">
           <button class="btn" id="acct-signout">Sign out</button>
-          <p class="muted" style="font-size:12.5px;margin:0">Your log stays on your phone; this account holds your email. <a href="../privacy.html" style="text-decoration:underline">See Privacy</a>.</p>
+          <p class="muted" style="font-size:12.5px;margin:0">Your log stays on your phone; this account holds your email and sign-in records. <a href="../privacy.html" style="text-decoration:underline">See Privacy</a>.</p>
         </div>
       </div>
     </div>

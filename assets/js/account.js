@@ -131,7 +131,10 @@
       readEntitlement(sess).then(function (tier) {
         var badge = $("acct-tier"); if (!badge) return;
         var plus = tier && tier !== "free";
-        badge.textContent = plus ? (tier === "lifetime" ? "Lifetime" : "Subscribed") : "Not subscribed";
+        // No entitlements table exists yet, so "free" here means "unknown", not
+        // "not subscribed": a paying subscriber would read a false "Not
+        // subscribed". Say where the real status lives instead.
+        badge.textContent = plus ? (tier === "lifetime" ? "Lifetime" : "Subscribed") : "Shown in the app";
         badge.classList.toggle("earned", !!plus);
         var hint = $("acct-plus-hint");
         if (hint) hint.hidden = !!plus;

@@ -86,7 +86,9 @@
      site still captures interest today with zero backend. */
   /* Live since 2026-09-07: a Cloudflare Worker (tools/waitlist-worker)
      storing signups in KV. Accepts JSON or form POST with "email". */
-  var WAITLIST_ENDPOINT = "https://stack-waitlist.squeeze251.workers.dev";
+  /* 2026-12-03: emptied. No page carries a waitlist form any more, and the
+     old workers.dev hostname exposed a personal account handle in public JS. */
+  var WAITLIST_ENDPOINT = "";
 
   /* waitlist (hero) — POST to endpoint when set, else mailto */
   document.querySelectorAll('form[data-form="waitlist"]').forEach(function (form) {
