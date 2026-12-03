@@ -1,7 +1,7 @@
 /* Stack split-S mark — locked brand geometry, verbatim from
    docs/growth/logo_round4/cairn_strata/hero_layouts.html (r 32, spine 55°,
-   L 22, stroke 26). Do not alter. Fixed colours regardless of theme: a
-   near-black #1A1815 tile with a white S (black-and-white mark, 2026-12-03).
+   L 22, stroke 26). Do not alter. Drawn as the bare S in the text colour
+   (dark on light pages, white on dark), no tile (Sim, 2026-12-03).
    Renders into every `.brand-mark[data-mark]` on the page. */
 (function () {
   function sq(n) {
@@ -29,12 +29,16 @@
       " L -40 " + T2[1];
   }
   var __u = 0;
+  // Default is the bare S: no tile, the S in the surrounding text colour
+  // (currentColor), still clipped by the invisible squircle so its arms end
+  // flat where the tile edge was (Sim, 2026-12-03). data-block="#hex" brings
+  // the tile back for a spot that needs it.
   function mark(block, gap, n) {
-    block = block || "#1A1815"; gap = gap || "#FAF8F4"; n = n || 5;
+    gap = gap || "currentColor"; n = n || 5;
     var id = "stackmk" + __u++;
     return '<svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true">' +
       '<defs><clipPath id="' + id + '"><path d="' + sq(n) + '"/></clipPath></defs>' +
-      '<path d="' + sq(n) + '" fill="' + block + '"/>' +
+      (block ? '<path d="' + sq(n) + '" fill="' + block + '"/>' : '') +
       '<g clip-path="url(#' + id + ')"><path d="' + sp(32, 55, 22) + '" fill="none" stroke="' + gap + '" stroke-width="26"/></g>' +
       "</svg>";
   }

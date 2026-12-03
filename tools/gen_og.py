@@ -26,7 +26,7 @@ FONT = os.path.join(ROOT, "assets", "fonts", "InterVariable.ttf")
 # JPEG, not PNG. The card is a photograph; the PNG of this exact image was
 # 632 KB, which is a slow, sometimes-skipped fetch for every unfurl.
 OUT = os.path.join(ROOT, "assets", "img", "og-v2.jpg")
-MARK = os.path.join(ROOT, "assets", "img", "mark-1024.png")
+MARK = os.path.join(ROOT, "assets", "img", "mark-glyph-paper-1024.png")
 
 W, H = 1200, 630
 INK = (243, 243, 245)
@@ -104,7 +104,7 @@ def main():
 
     d = ImageDraw.Draw(im)
 
-    # The split-S mark, black and white (near-black tile, white S), pasted
+    # The bare split-S (white S, no tile: Sim 2026-12-03), pasted
     # from the brand master the app icon is made from.
     mk = Image.open(MARK).convert("RGBA").resize((76, 76), Image.LANCZOS)
     im.paste(mk, (96 - 38, 300 - 38), mk)
