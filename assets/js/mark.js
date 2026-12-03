@@ -1,7 +1,7 @@
 /* Stack split-S mark — locked brand geometry, verbatim from
    docs/growth/logo_round4/cairn_strata/hero_layouts.html (r 32, spine 55°,
    L 22, stroke 26). Do not alter. Fixed colours regardless of theme: a
-   #5FBFB3 tile with a white S (docs/growth/brand_world/site_final.html).
+   near-black #1A1815 tile with a white S (black-and-white mark, 2026-12-03).
    Renders into every `.brand-mark[data-mark]` on the page. */
 (function () {
   function sq(n) {
@@ -30,7 +30,7 @@
   }
   var __u = 0;
   function mark(block, gap, n) {
-    block = block || "#5FBFB3"; gap = gap || "#FAF8F4"; n = n || 5;
+    block = block || "#1A1815"; gap = gap || "#FAF8F4"; n = n || 5;
     var id = "stackmk" + __u++;
     return '<svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true">' +
       '<defs><clipPath id="' + id + '"><path d="' + sq(n) + '"/></clipPath></defs>' +
