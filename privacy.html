@@ -13,10 +13,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://trackyourstack.app/privacy.html" />
   <meta property="og:image" content="https://trackyourstack.app/assets/img/og-v2.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Stack: track everything you take" />
   <meta property="og:site_name" content="Stack" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
   <link rel="icon" type="image/png" href="assets/img/icon.png" />
+  <link rel="apple-touch-icon" href="/assets/img/icon.png" />
   <link rel="preload" href="assets/fonts/inter-subset.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/mono.css?v=4" />
   <script>(function(){try{var t=localStorage.getItem("stack-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
@@ -38,9 +42,10 @@
     <article class="legal">
       <a href="index.html" class="back-link">← Back to Stack</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 3, 2026</p>
+      <p class="updated">Last updated: December 4, 2026</p>
 
       <p>Stack (the “App”) and the website trackyourstack.app are run by <strong>Cedar Hills Studio LLC</strong> (“we”, “us”, “our”).
+        Stack: Supplement Tracker (on Google Play, from developer Track Your Stack) is made by Cedar Hills Studio LLC.
         This policy explains what the App and the website do with your information.
         Questions: <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a>.</p>
 
@@ -101,7 +106,7 @@
       <p><strong>3.8 Email updates (optional).</strong> If you join the updates list in the App, we store the email address you enter, where in the App you signed up, and your app and operating system version, with Supabase. We use it only to email you about Stack.</p>
       <p><strong>3.9 Backup files you make.</strong> <strong>Settings → Data &amp; backup → Backup &amp; restore</strong> writes a file with your whole log and hands it to your phone’s share sheet, so you can save it where you like. If you set a password, the file is encrypted with it, and we cannot recover that password. <strong>If you leave the password blank, the file is not encrypted</strong>, and anyone who gets the file can read it. We never receive backup files. Where you save one, that service’s terms apply.</p>
       <p><strong>3.10 Cloud backup.</strong> Not offered in this version of the App. If you used it in an earlier test version, deleting your account removes a copy stored under the same email (<a href="#deleting">Section 9</a>), or email us to delete it.</p>
-      <p id="email-list"><strong>3.11 The website.</strong> trackyourstack.app uses no analytics and no advertising cookies. It remembers your light or dark choice in your browser. If you sign in on the website’s account page, Supabase emails you a one-time sign-in link (which creates an account if you did not have one) and your browser keeps your session until you sign out. The partner application form opens your own email app with the details you typed; nothing is sent until you send that email. If you joined the waitlist on an earlier version of the website, we stored your email address, the time, your browser’s user agent and the page you came from, with Cloudflare; we use it only to tell you about Stack, and you can ask us to delete it. Our hosting provider may keep standard server logs.</p>
+      <p id="email-list"><strong>3.11 The website.</strong> trackyourstack.app uses no analytics and no advertising cookies. It remembers your light or dark choice in your browser. The partner application form opens your own email app with the details you typed; nothing is sent until you send that email. If you joined the waitlist on an earlier version of the website, we stored your email address, the time, your browser’s user agent and the page you came from, with Cloudflare; we use it only to tell you about Stack, and you can ask us to delete it. The website is hosted on GitHub Pages, which may keep standard server logs.</p>
 
       <h2>4. Who receives information (service providers)</h2>
       <p>Each provider gets only what it needs for its job, as described in Section 3:</p>
@@ -109,8 +114,9 @@
         <li><strong>Aptabase</strong> (usage counts) and <strong>Sentry</strong> (crash reports).</li>
         <li><strong>Google Play</strong> or the <strong>App Store</strong> (payments) and <strong>RevenueCat</strong> (subscription status).</li>
         <li><strong>Supabase</strong> (account, feedback and email-updates storage) and <strong>Resend</strong> (sign-in and account emails).</li>
-        <li><strong>Cloudflare</strong> (our server for Juno and the website), <strong>OpenRouter</strong>, and the model host behind it (NVIDIA, or DeepInfra), only for building your stack after you allow it.</li>
-        <li><strong>Google ML Kit</strong> runs on your phone and receives nothing from us. Your phone’s speech service handles dictation.</li>
+        <li><strong>Cloudflare</strong> (our server for Juno, our domain’s DNS, and forwarding email sent to hello@trackyourstack.app), <strong>OpenRouter</strong>, and the model host behind it (NVIDIA, or DeepInfra); OpenRouter and the model host only for building your stack after you allow it.</li>
+        <li><strong>GitHub Pages</strong> (hosts the website; it receives your network address and browser details when you visit, under GitHub’s privacy statement).</li>
+        <li><strong>Google ML Kit</strong> reads label and lab-report text on your phone; the image never leaves it. ML Kit sends Google technical data (device model, OS version, app version, a random installation ID and performance figures) for diagnostics, under Google’s terms. Your phone’s speech service handles dictation.</li>
       </ul>
       <p>Apart from the model providers’ own practices described in Section 3.5, these providers handle the information to provide their service to us, under their own terms and privacy policies, and not to advertise to you. We may also share information if the law requires it, to protect someone’s safety, or as part of a sale or merger of our business, in which case this policy keeps applying to it.</p>
 
@@ -166,15 +172,7 @@
       <p><strong>For California residents (categories).</strong> In the last 12 months we collected: identifiers (email address, account ID, random customer and session IDs); commercial information (your subscription and purchases); internet or app activity (usage counts, crash reports); and sensitive personal information (health-related text you choose to send while building your stack, or put in feedback). Sources, purposes, recipients and how long we keep each are in Sections 3, 4 and 6. We have not sold or shared any of it, and we do not knowingly sell or share information of anyone under 16.</p>
 
       <h2 id="consumer-health-data">12. Consumer health data (Washington, Nevada, Connecticut and similar laws)</h2>
-      <p>This section is our consumer health data privacy policy.</p>
-      <ul>
-        <li><strong>What we collect:</strong> text you allow us to send while building your stack, which may name medicines, doses, conditions or lab values (Section 3.5); health details you choose to write in feedback (Section 3.7); and your account email and subscription status, to the extent they show that you use a health-tracking app (Sections 3.3 and 3.4). Everything else you log stays on your phone and we do not collect it.</li>
-        <li><strong>Why:</strong> to read your setup text so the App can fill in your stack, to answer your feedback, and to run your account and subscription.</li>
-        <li><strong>Where it comes from:</strong> from you, through the App.</li>
-        <li><strong>Who receives it:</strong> only the service providers that process it for us: Cloudflare, OpenRouter and the model host (NVIDIA or DeepInfra) for setup text; Supabase for feedback and accounts; RevenueCat and your app store for subscriptions; Resend for account emails. We have no affiliates that receive it.</li>
-        <li><strong>We do not sell consumer health data</strong>, and we do not use it for advertising.</li>
-        <li><strong>Your rights:</strong> to confirm whether we hold your consumer health data, to see it, to have it deleted, and to withdraw consent (Section 7). Email <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a>. We answer within 45 days. If we refuse, reply with “Appeal” and we will answer within 45 days.</li>
-      </ul>
+      <p>Our Consumer Health Data Privacy Policy is at <a href="consumer-health-data.html">https://trackyourstack.app/consumer-health-data.html</a>.</p>
 
       <h2>13. If you live outside the United States</h2>
       <p>We are based in the United States, and our providers may process information in the United States and other countries. Where the GDPR or UK GDPR applies, Cedar Hills Studio LLC is the controller. We rely on your <strong>consent</strong> for setup text sent to the model providers (which can be health data) and for email updates; on <strong>our contract with you</strong> to run your account and subscription; and on our <strong>legitimate interest</strong> in keeping the App working (crash reports and usage counts). You have the rights to access, correct, delete, restrict, object, port your data, and withdraw consent at any time, and you can complain to your local data protection authority. To use any of these rights, email hello@trackyourstack.app.</p>
@@ -192,7 +190,7 @@
   <footer class="footer">
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> Cedar Hills Studio LLC — the operator of Stack.</span>
-      <span><a href="tools/">Tools</a> · <a href="templates/">Templates</a> · <a href="guides/">Guides</a> · <a href="terms.html">Terms</a> · <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></span>
+      <span><a href="support.html">Support</a> · <a href="data-deletion.html">Data deletion</a> · <a href="terms.html">Terms</a> · <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a> · <a href="mailto:hello@trackyourstack.app">hello@trackyourstack.app</a></span>
     </div>
     <div class="disclaimer-band">Stack is a personal tracking tool, not medical advice. Talk to your doctor or pharmacist about your treatment.</div>
   </footer>

@@ -1,0 +1,11 @@
+# GitHub Pages (Jekyll) build settings. Internal notes and tooling live
+# outside this repo; this list keeps them from ever being published again.
+exclude:
+  - README.md
+  - SESSION_D_HANDOFF.md
+  - DESIGN_RESEARCH.md
+  - SITE_CHECKLIST.md
+  - WEB_RAIL.md
+  - tools/waitlist-worker
+  - tools/*.py
+  - .claude

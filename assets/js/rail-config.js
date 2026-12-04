@@ -1,4 +1,5 @@
-/* Stack web rail — single config block. See WEB_RAIL.md.
+/* Stack web rail — single config block. (Web sign-in was retired 2026-12-04;
+ * assets/js/account.js is gone. Only site.js reads this, for checkout links.)
  *
  * Supabase URL + anon key are the app's OWN committed values (public,
  * RLS-gated — safe to ship, identical to lib/core/analytics/analytics_config).

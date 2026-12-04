@@ -157,8 +157,14 @@
      it does not overstate anything — and it is what shipped, because the label
      is baked into the markup and the fallback is in here. So when no store URL
      is configured the button RELABELS ITSELF and drops the Play glyph, rather
-     than promising a store it cannot open. Paste the URL below and the original
-     label comes back with no markup change. */
+     than promising a store it cannot open.
+     2026-12-04: the static markup now ships the honest pre-launch label too
+     (<span class="sb-text">Get notified at launch</span>), so no-JS visitors and
+     link unfurlers never see a Play badge. AT LAUNCH: paste the store URL below
+     AND put this badge markup back inside each .store-badge (index.html x2,
+     pricing/index.html x2):
+       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3.2v17.6c0 .5.3.8.7.8.2 0 .4-.1.5-.2L17 13l-3-3L4.2 2.4c-.1-.1-.3-.2-.5-.2-.4 0-.7.4-.7 1z" fill="currentColor"/></svg>
+       <span class="sb-text"><span class="sb-top">Get it on</span><span class="sb-main">Google Play</span></span> */
   document.querySelectorAll(".store-badge[data-store]").forEach(function (b) {
     var urls = { play: "", apple: "" }; // paste real store URLs at launch
     if (!urls[b.getAttribute("data-store")]) {
@@ -187,6 +193,7 @@
   document.querySelectorAll('form[data-form]:not([data-form="waitlist"])').forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (form.checkValidity && !form.checkValidity()) { form.reportValidity(); return; }
       var kind = form.getAttribute("data-form") || "form";
       var subjBits = [];
       var lines = [];
