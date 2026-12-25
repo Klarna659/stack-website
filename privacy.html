@@ -42,7 +42,7 @@
     <article class="legal">
       <a href="index.html" class="back-link">← Back to Stack</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 4, 2026</p>
+      <p class="updated">Last updated: December 25, 2026</p>
 
       <p>Stack (the “App”) and the website trackyourstack.app are run by <strong>Cedar Hills Studio LLC</strong> (“we”, “us”, “our”).
         Stack: Supplement Tracker (on Google Play, from developer Track Your Stack) is made by Cedar Hills Studio LLC.
@@ -95,10 +95,10 @@
       <p><strong>3.4 Your account (optional, Supabase).</strong> You can use the App without an account by choosing “Continue without an account”. If you make one, our backend provider <strong>Supabase</strong> stores your email address and an account ID. It also keeps standard sign-in records, such as sign-in times and the network address used, for security. Your 6-digit code is emailed through our email provider, <strong>Resend</strong>. Your account does not hold your log.</p>
       <p><strong>3.5 Building your stack with Juno (the App asks first).</strong> When you set up your stack, or use “Add your whole stack”, your phone first tries to read what you typed, said or scanned by itself. If it cannot, and only after you allow it in a one-time prompt, the App sends <strong>that text</strong> to be read by an AI language model:</p>
       <ul>
-        <li>It goes through our server on <strong>Cloudflare</strong> to <strong>OpenRouter</strong> (an AI model router), and on to the company hosting the model. Today that is NVIDIA’s model served through OpenRouter, with <strong>DeepInfra</strong> as a backup host.</li>
+        <li>It goes through our server on <strong>Cloudflare</strong> to <strong>OpenRouter</strong> (an AI model router), and on to <strong>DeepInfra</strong>, the company hosting the model (NVIDIA’s language model). Our server is set to use no other host.</li>
         <li>The text is what you typed or dictated, or the text your phone read off a label photo. <strong>The photo itself is never sent.</strong> The text can include medicine names, doses and conditions you mention.</li>
         <li>No account, email or device ID is attached. Our server uses your network address only to limit how many requests one connection can make; we do not store it.</li>
-        <li>We do not keep the text. OpenRouter and the model hosts may keep logs under their own policies, and some free model endpoints may use requests to improve their models. We cannot control that, so leave out anything you would rather not send.</li>
+        <li>We do not keep the text. Our server tells OpenRouter to use only a host that does not collect the text, which rules out hosts that store it or train on it. OpenRouter and DeepInfra still run under their own policies, and we do not control their systems, so leave out anything you would rather not send.</li>
         <li>You can turn this off at any time in <strong>Settings → Help &amp; about → Juno permission</strong>. Adding things by hand always works.</li>
       </ul>
       <p><strong>3.6 Voice dictation.</strong> If you tap the microphone, your phone’s own speech recognition service (Google or Apple) turns your speech into text. It may process the audio on its servers under its own policy. The App uses only the text. We never receive or keep the recording.</p>
@@ -114,7 +114,7 @@
         <li><strong>Aptabase</strong> (usage counts) and <strong>Sentry</strong> (crash reports).</li>
         <li><strong>Google Play</strong> or the <strong>App Store</strong> (payments) and <strong>RevenueCat</strong> (subscription status).</li>
         <li><strong>Supabase</strong> (account, feedback and email-updates storage) and <strong>Resend</strong> (sign-in and account emails).</li>
-        <li><strong>Cloudflare</strong> (our server for Juno, our domain’s DNS, and forwarding email sent to hello@trackyourstack.app), <strong>OpenRouter</strong>, and the model host behind it (NVIDIA, or DeepInfra); OpenRouter and the model host only for building your stack after you allow it.</li>
+        <li><strong>Cloudflare</strong> (our server for Juno, our domain’s DNS, and forwarding email sent to hello@trackyourstack.app), <strong>OpenRouter</strong>, and the model host behind it (<strong>DeepInfra</strong>); OpenRouter and DeepInfra only for building your stack after you allow it.</li>
         <li><strong>GitHub Pages</strong> (hosts the website; it receives your network address and browser details when you visit, under GitHub’s privacy statement).</li>
         <li><strong>Google ML Kit</strong> reads label and lab-report text on your phone; the image never leaves it. ML Kit sends Google technical data (device model, OS version, app version, a random installation ID and performance figures) for diagnostics, under Google’s terms. Your phone’s speech service handles dictation.</li>
       </ul>
