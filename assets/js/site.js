@@ -152,35 +152,7 @@
     });
   });
 
-  /* store badges. ⚠ A button labelled "Get it on Google Play" that opens a mail
-     draft is the one dishonest interaction on a page whose entire pitch is that
-     it does not overstate anything — and it is what shipped, because the label
-     is baked into the markup and the fallback is in here. So when no store URL
-     is configured the button RELABELS ITSELF and drops the Play glyph, rather
-     than promising a store it cannot open.
-     2026-12-04: the static markup now ships the honest pre-launch label too
-     (<span class="sb-text">Get notified at launch</span>), so no-JS visitors and
-     link unfurlers never see a Play badge. AT LAUNCH: paste the store URL below
-     AND put this badge markup back inside each .store-badge (index.html x2,
-     pricing/index.html x2):
-       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3.2v17.6c0 .5.3.8.7.8.2 0 .4-.1.5-.2L17 13l-3-3L4.2 2.4c-.1-.1-.3-.2-.5-.2-.4 0-.7.4-.7 1z" fill="currentColor"/></svg>
-       <span class="sb-text"><span class="sb-top">Get it on</span><span class="sb-main">Google Play</span></span> */
-  document.querySelectorAll(".store-badge[data-store]").forEach(function (b) {
-    var urls = { play: "", apple: "" }; // paste real store URLs at launch
-    if (!urls[b.getAttribute("data-store")]) {
-      var glyph = b.querySelector("svg");
-      if (glyph) { glyph.remove(); }
-      var label = b.querySelector(".sb-text");
-      if (label) { label.textContent = "Get notified at launch"; }
-      else { b.textContent = "Get notified at launch"; }
-    }
-    b.addEventListener("click", function () {
-      var u = urls[b.getAttribute("data-store")];
-      if (u) { window.open(u, "_blank", "noopener"); return; }
-      window.location.href = "mailto:" + EMAIL +
-        "?subject=Notify%20me%20when%20Stack%20launches&body=Tell%20me%20when%20Stack%20is%20live.";
-    });
-  });
+  /* store badges are plain links to Google Play in the markup (live 2026-12-25). */
 
   /* forms → mailto fallback (no backend yet); serializes every named field.
      ⚠ NOT the waitlist. It has its own handler above, and this selector used to
